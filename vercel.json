@@ -1,0 +1,16 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/fetch-news",
+      "schedule": "0 2 * * *"
+    },
+    {
+      "path": "/api/cron/process-news",
+      "schedule": "30 2 * * *"
+    },
+    {
+      "path": "/api/cron/generate-briefings",
+      "schedule": "0 3 * * *"
+    }
+  ]
+}
